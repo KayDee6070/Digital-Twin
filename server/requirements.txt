@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+psycopg2-binary
+sqlalchemy
+paho-mqtt
+passlib[bcrypt]
+python-dotenv
+pandas
